@@ -11,6 +11,7 @@
 * Backend: JavaScript, PHP
 * Database: MongoDB
 * AI Processing: Amazon Web Services (AWS)
+* Data Processing: TensorFlow, Chart.js, Pandas, PapaParse
 * Package Manager: Node Package Manager (NPM)
 
 
