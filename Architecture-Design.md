@@ -19,7 +19,6 @@
 * Technology: 
 * Purpose: 
 
-
 Main Features:
 * Automatically categorize transactions using AI.
 * Detect recurring expenses and subscriptions.
@@ -32,7 +31,23 @@ Main Features:
 * Smart saving tips
 * Payment reminders for upcoming bills.
 
+### 2. Financial Statement Analysis
+* Technology: AWS, TensorFlow, Pandas, PapaParse
+* Purpose: Read/extract data gathered from financial paperwork (bank statements, IRS 1040/1099 forms, W-2 forms, invoices, etc..).
 
+### 3. Internal Database
+* Technology: MongoDB, JSON, PHP
+* Purpose: Store the user's account information, financial data, transactions, uploaded files, and bank account information (if possible).
+
+### 4. Future Income Prediction
+* Technology: AWS, TensorFlow, Chart.js, Pandas, PapaParse
+* Purpose: Estimates the user's total income, monthly mortgage, medical bills, car insurance deductibles, and other expenses. Then uses that result to predict the user's future budget progression.
+
+### 5. Financial Advice and Tips
+* Technology: AWS
+* Purpose: Provides the user with advice on how they can save money, minimize liability, gain equity, and decide which investment plans will benefit them the best.
+
+### 6. Work Flow
 Steps:
 
 
