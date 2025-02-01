@@ -7,11 +7,11 @@
 
 # Languages/Frameworks/Libraries/Services/APIs:
 ## Technology Stack:
-* Frontend: 
-* Backend: HTML
-* Database: 
-* AI Processing: 
-* Package Manager:
+* Frontend: HTML 
+* Backend: JavaScript, PHP
+* Database: MongoDB
+* AI Processing: Amazon Web Services (AWS)
+* Package Manager: Node Package Manager (NPM)
 
 
 ### 1. User Interface Layer (UI)
