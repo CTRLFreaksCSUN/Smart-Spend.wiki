@@ -7,7 +7,7 @@
 
 # Languages/Frameworks/Libraries/Services/APIs:
 ## Technology Stack:
-* Frontend: HTML 
+* Frontend: HTML, CSS
 * Backend: JavaScript, PHP
 * Database: MySQL/MongoDB
 * AI Processing: Amazon Web Services (AWS)
@@ -16,8 +16,8 @@
 
 
 ### 1. User Interface Layer (UI)
-* Technology: 
-* Purpose: 
+* Technology: HTML, CSS
+* Purpose: This markup language is responsible for establishing the web application and its contents. It is supported by CSS, a style sheet language, for enhancing the appearance of the webpages.
 
 Main Features:
 * Automatically categorize transactions using AI.
