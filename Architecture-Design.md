@@ -9,7 +9,7 @@
 ## Technology Stack:
 * Frontend: HTML 
 * Backend: JavaScript, PHP
-* Database: MongoDB
+* Database: MySQL/MongoDB
 * AI Processing: Amazon Web Services (AWS)
 * Data Processing: TensorFlow, Chart.js, Pandas, PapaParse, mpld3 (matlabplot)
 * Package Manager: Node Package Manager (NPM)
@@ -49,14 +49,15 @@ CSV Data Parsing:
 * Data Integrity: Verifies that financial data is accurate, reliable and cannot be altered by outside parties.
 
 ### 3. Internal Database
-* Technology: MongoDB, JSON, PHP
+* Technology: MySQL/MongoDB, JSON, PHP
 * Purpose: Store the user's account information, financial data, transactions, uploaded files, and bank account information (if possible).
 
 Structure:
 
 * Financial Statement Storage: Stored as single pdf documents in BLOB (Binary Large Object) format.
 * Metadata: Stores information such as the Account holder's full name, address, total income, assets, liability, and other relevant details.
-* 
+* Expected Costs: Uses the data to predict upcoming bills, taxes, or the rate at which the user spends over their budget limit. 
+* Monthly Summaries: Provides the user with a monthly overview of all their economic activity, as referenced by the data.
 
 ### 4. Future Income Prediction
 * Technology: AWS, TensorFlow, Chart.js, Pandas, PapaParse
