@@ -60,15 +60,29 @@ Structure:
 * Monthly Summaries: Provides the user with a monthly overview of all their economic activity, as referenced by the data.
 
 ### 4. Future Income Prediction
-* Technology: AWS, TensorFlow, Chart.js, Pandas, PapaParse
+* Technology: AWS, TensorFlow, Chart.js, Pandas
 * Purpose: Estimates the user's total income, monthly mortgage, medical bills, car insurance deductibles, and other expenses. Then uses that result to predict the user's future budget progression.
+
+Steps:
+
+1. Retrieve Data: Reads from within database for financial statistics.
+2. Estimate Costs: Calculates total wages, expenses, and liability.
+3. Identify Spending Habits: TensorFlow frameworks and the Pandas library can detect patterns from the nature of the data.
+4. Guess Solution: Uses Generative AI solutions from AWS to generate results for the user's request.
+5. Output: Returns advice for user in text on the best approaches to improving their economic standing.
+6. Showcase Predicted Outcomes: Presents the rate at which the user's income grows or declines, then shows how it could change if they conform to the advice. This is presented by a graph or various models with Chart.js. 
 
 ### 5. Financial Advice and Tips
 * Technology: AWS
 * Purpose: Provides the user with advice on how they can save money, minimize liability, gain equity, and decide which investment plans will benefit them the best.
 
+Generative AI
+* Investment Options: Offers less expensive options for products that the user can afford, such as food, clothing, office supplies, streaming service subscriptions, and more. AWS could also offer products sold on the Amazon online store.
+* Smart Saving Tips: Gives the best advice for the user to save money and reduce debt for future reference.
+
 ### 6. Work Flow
-Steps:
+
+1.
 
 
 # Task Assignments
