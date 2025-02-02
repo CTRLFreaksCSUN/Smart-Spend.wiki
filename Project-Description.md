@@ -3,9 +3,9 @@ Smart Spend is an AI intelligent expense tracking website that will use AI to he
 
 
 ### **Technologies**
-* Libraries: 
-* APIs: Azure 
-* Frameworks: 
+* Libraries: Pandas, Chart.js, PapaParse, mpld3 (matlabplot)
+* APIs: Amazon Web Services (AWS)
+* Frameworks: TensorFlow
 * IDE: Microsoft Visual Studio, VSCode, IntelliJ
 * Testing environment(s): Microsoft Visual Studio, VSCode, IntelliJ
 * Platform: Web
