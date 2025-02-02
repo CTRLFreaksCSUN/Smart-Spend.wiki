@@ -40,9 +40,13 @@ Amazon Textract API:
 * Optical Character Recognition: Includes the addition of understanding handwriting and foreign language translation.
 * Fallback: If e-text analysis fails, then it yields inaccurate results or the scan preemptively stops itself before any more problems arise. 
 
-Data and Resource Management:
-* Categorizing Transactions:
-* Modeling Visual Charts and Graphs:
+Data and Resource Management (TensorFlow):
+* Categorizing Transactions: Classifies transactions into either bank fees, loan payments, college tuition, medical bills, groceries, or other types of expenses.
+* Modeling Visual Charts and Graphs: Uses the mpld3 JavaScript library to convert Matplotlib presentations into JSON format for viewing.
+
+CSV Data Parsing:
+* Pandas and PapaParse: Auxiliary libraries to gather data from CSV files (Excel spreadsheets) by converting them to JSON format.
+* Data Integrity: Verifies that financial data is accurate, reliable and cannot be altered by outside parties.
 
 ### 3. Internal Database
 * Technology: MongoDB, JSON, PHP
