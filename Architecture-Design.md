@@ -35,6 +35,15 @@ Main Features:
 * Technology: AWS, TensorFlow, Pandas, PapaParse
 * Purpose: Read/extract data gathered from financial paperwork (bank statements, IRS 1040/1099 forms, W-2 forms, invoices, etc..).
 
+Amazon Textract API:
+* Electronic Document (E-doc) Scanning: Able to process and interpret raw text data from ".pdf" documents using Machine Learning algorithms.
+* Optical Character Recognition: Includes the addition of understanding handwriting and foreign language translation.
+* Fallback: If e-text analysis fails, then it yields inaccurate results or the scan preemptively stops itself before any more problems arise. 
+
+Data and Resource Management:
+* Categorizing Transactions:
+* Modeling Visual Charts and Graphs:
+
 ### 3. Internal Database
 * Technology: MongoDB, JSON, PHP
 * Purpose: Store the user's account information, financial data, transactions, uploaded files, and bank account information (if possible).
