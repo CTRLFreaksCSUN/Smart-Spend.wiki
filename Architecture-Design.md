@@ -11,7 +11,7 @@
 * Backend: JavaScript, PHP
 * Database: MongoDB
 * AI Processing: Amazon Web Services (AWS)
-* Data Processing: TensorFlow, Chart.js, Pandas, PapaParse
+* Data Processing: TensorFlow, Chart.js, Pandas, PapaParse, mpld3 (matlabplot)
 * Package Manager: Node Package Manager (NPM)
 
 
@@ -36,13 +36,13 @@ Main Features:
 * Purpose: Read/extract data gathered from financial paperwork (bank statements, IRS 1040/1099 forms, W-2 forms, invoices, etc..).
 
 Amazon Textract API:
-* Electronic Document (E-doc) Scanning: Able to process and interpret raw text data from ".pdf" documents using Machine Learning algorithms.
+* Electronic Document (E-doc) Scanning: Able to process and interpret raw text data from pdf documents using Machine Learning algorithms.
 * Optical Character Recognition: Includes the addition of understanding handwriting and foreign language translation.
 * Fallback: If e-text analysis fails, then it yields inaccurate results or the scan preemptively stops itself before any more problems arise. 
 
 Data and Resource Management (TensorFlow):
 * Categorizing Transactions: Classifies transactions into either bank fees, loan payments, college tuition, medical bills, groceries, or other types of expenses.
-* Modeling Visual Charts and Graphs: Uses the mpld3 JavaScript library to convert Matplotlib presentations into JSON format for viewing.
+* Modeling Visual Charts and Graphs: Uses the mpld3 JavaScript library to convert Matplotlib presentations into JSON format for viewing. Also uses the Chart.js module for more attractive features.
 
 CSV Data Parsing:
 * Pandas and PapaParse: Auxiliary libraries to gather data from CSV files (Excel spreadsheets) by converting them to JSON format.
@@ -51,6 +51,12 @@ CSV Data Parsing:
 ### 3. Internal Database
 * Technology: MongoDB, JSON, PHP
 * Purpose: Store the user's account information, financial data, transactions, uploaded files, and bank account information (if possible).
+
+Structure:
+
+* Financial Statement Storage: Stored as single pdf documents in BLOB (Binary Large Object) format.
+* Metadata: Stores information such as the Account holder's full name, address, total income, assets, liability, and other relevant details.
+* 
 
 ### 4. Future Income Prediction
 * Technology: AWS, TensorFlow, Chart.js, Pandas, PapaParse
