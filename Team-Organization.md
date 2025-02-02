@@ -5,10 +5,11 @@
 ### Project Details
 * Platform: Web
 * IDE: Microsoft Visual Studio, VSCode, IntelliJ
-* Backend: 
-* Libraries: 
-* APIs: 
-* Package Manager: 
+* Frontend: HTML, CSS
+* Backend: JavaScript, PHP
+* Libraries: Pandas, PapaParse, mpld3 (matlabplot), Chart.js
+* APIs: Amazon Web Services (AWS)
+* Package Manager: Node Package Manager (NPM)
 
 ### Team Roles
 * Jessica Babos: Project Manager, Editor, Tester, Analyst, Application Developer
