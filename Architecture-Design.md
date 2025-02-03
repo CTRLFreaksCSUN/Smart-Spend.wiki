@@ -9,7 +9,7 @@
 ## Technology Stack:
 * Frontend: HTML, CSS
 * Backend: JavaScript, PHP
-* Database: MySQL/MongoDB
+* Database: MySQL
 * AI Processing: Amazon Web Services (AWS)
 * Data Processing: TensorFlow, Chart.js, Pandas, PapaParse, mpld3 (matlabplot)
 * Package Manager: Node Package Manager (NPM)
@@ -49,7 +49,7 @@ CSV Data Parsing:
 * Data Integrity: Verifies that financial data is accurate, reliable and cannot be altered by outside parties.
 
 ### 3. Internal Database
-* Technology: MySQL/MongoDB, JSON, PHP
+* Technology: MySQL, JSON, PHP
 * Purpose: Store the user's account information, financial data, transactions, uploaded files, and bank account information (if possible).
 
 Structure:
