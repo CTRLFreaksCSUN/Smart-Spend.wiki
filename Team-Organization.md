@@ -6,7 +6,7 @@
 * Platform: Web
 * IDE: Microsoft Visual Studio, VSCode, IntelliJ
 * Frontend: HTML, CSS
-* Backend: JavaScript, PHP
+* Backend: JavaScript, PHP, MySQL
 * Libraries: Pandas, PapaParse, mpld3 (matlabplot), Chart.js
 * APIs: Amazon Web Services (AWS)
 * Package Manager: Node Package Manager (NPM)
