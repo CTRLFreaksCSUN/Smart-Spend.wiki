@@ -5,7 +5,7 @@
 ### Project Details
 * Platform: Web
 * IDE: Microsoft Visual Studio, VSCode, IntelliJ
-* Frontend: HTML, CSS
+* Frontend: HTML, CSS, React.js
 * Backend: JavaScript, PHP, MySQL
 * Libraries: Pandas, PapaParse, mpld3 (matlabplot), Chart.js
 * APIs: Amazon Web Services (AWS)
