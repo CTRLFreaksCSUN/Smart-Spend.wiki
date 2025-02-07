@@ -7,7 +7,7 @@
 
 # Languages/Frameworks/Libraries/Services/APIs:
 ## Technology Stack:
-* Frontend: HTML, CSS
+* Frontend: HTML, CSS, React.js
 * Backend: JavaScript, PHP
 * Database: MySQL
 * AI Processing: Amazon Web Services (AWS)
