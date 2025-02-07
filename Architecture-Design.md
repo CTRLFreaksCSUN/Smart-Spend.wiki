@@ -16,8 +16,8 @@
 
 
 ### 1. User Interface Layer (UI)
-* Technology: HTML, CSS
-* Purpose: This markup language is responsible for establishing the web application and its contents. It is supported by CSS, a style sheet language, for enhancing the appearance of the webpages.
+* Technology: HTML, CSS, React.js
+* Purpose: This markup language is responsible for establishing the web application and its contents. It is supported by CSS, a style sheet language, for enhancing the appearance of the webpages. For extra support, we will be using the React.js framework to build more dynamic interfaces.
 
 Main Features:
 * Automatically categorize transactions using AI.
