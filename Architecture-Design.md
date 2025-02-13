@@ -1,6 +1,9 @@
 # Design
 ## Views
 
+![Screenshot 2025-02-13 083036](https://github.com/user-attachments/assets/326ec8c1-b3f0-4cb1-9a70-76a0ed6e99f1)
+![Screenshot 2025-02-13 083140](https://github.com/user-attachments/assets/440bca83-b590-4d67-a4e1-67bf1cf95e05)
+![Screenshot 2025-02-13 083211](https://github.com/user-attachments/assets/a16b6456-3f40-49e9-8e6f-fd7e42208bb3)
 
 ## Website Architecture diagram
 
