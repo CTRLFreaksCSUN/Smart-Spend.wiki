@@ -82,8 +82,13 @@ Generative AI
 
 ### 6. Work Flow
 
-1.
-
+1. Sign in/Sign up
+2. If new account is created, you are asked to enter monthly income, overall budget, and daily expenses.
+3. View financial estimates and data charts on dashboard page.
+4. Choose preference on which type of recorded expenses to analyze (sorted into different categories).
+5. On bottom right corner of the page, you have the option to ask OpenAI to offer free advice for preserving money and other financial needs.
+5. For additional details on financial records, you can upload digital paperwork or spreadsheets, which is translated into data and stored in the database by OpenAI.
+6. Once finished with session, sign out.
 
 # Task Assignments
 * Jessica Babos: Project Manager, Editor, Tester, Analyst, Application Developer. 
