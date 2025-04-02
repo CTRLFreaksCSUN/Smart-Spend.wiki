@@ -33,9 +33,12 @@ Main Features:
 * Custom dashboards with graphs and charts.
 * Smart saving tips
 * Payment reminders for upcoming bills.
+* Budget reallocation *AI Agent.
+* Spending trend interpreter *AI Agent.
+
 
 ### 2. Financial Statement Analysis
-* Technology: AWS, TensorFlow, Pandas, PapaParse
+* Technology: AWS, TensorFlow, Pandas, PapaParse, scikit-learn
 * Purpose: Read/extract data gathered from financial paperwork (bank statements, IRS 1040/1099 forms, W-2 forms, invoices, etc..).
 
 Amazon Textract API:
