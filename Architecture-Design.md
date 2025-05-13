@@ -10,12 +10,12 @@
 
 # Languages/Frameworks/Libraries/Services/APIs:
 ## Technology Stack:
-* Frontend: HTML, CSS, React.js
-* Backend: JavaScript, PHP
-* Database: MySQL
+* Frontend: HTML, CSS, Flask
+* Backend: JavaScript, PHP, Python
+* Database: Amazon DynamoDB
 * AI Processing: Amazon Web Services (AWS)
-* Data Processing: TensorFlow, Chart.js, Pandas, PapaParse, mpld3 (matlabplot)
-* Package Manager: Node Package Manager (NPM)
+* Data Processing: ARIMA (Autoregressive Integrated Moving Average), Pandas, scipy, Pydantic,Chart.js
+* Package Manager: Node Package Manager (NPM), PIP, Composer
 
 
 ### 1. User Interface Layer (UI)
